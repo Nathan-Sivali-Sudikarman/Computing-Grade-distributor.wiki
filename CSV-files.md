@@ -49,4 +49,4 @@ Do note that the current implementation of the code only allows for *1s or 0s* t
 
 If you have any criteria that requires more than a 1 or 0, consider splitting the criteria into different components. An example would be the "Style points" field above, which has been split into "Style points 1", "Style points 2" and "Style points 3".
 
-This program supports more than 1 question file, depending on how many questions you have. Just make the corresponding edit to the code.
+This program supports more than 1 question file, depending on how many questions you have. [Just make the corresponding edit to the code.](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#the-individual-question-files)
