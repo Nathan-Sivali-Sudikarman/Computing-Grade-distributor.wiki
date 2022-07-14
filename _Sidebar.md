@@ -1,3 +1,13 @@
 # Quickstart
-
+* [Home](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki)
+* [Prerequisites](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Prerequisites)
 * [CSV files](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/CSV-files)
+** [Introduction] (https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/CSV-files#introduction)
+** [Overview](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/CSV-files#introduction)
+** [Individual questions](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/CSV-files#questions)
+* [Editing the code and running](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code)
+** [Picking the right files] (https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#picking-the-right-files)
+*** [The overview file](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#the-overview-file)
+*** [The individual question file](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#the-individual-question-files)
+*** [Setting up the email](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#setting-up-the-e-mail)
+**[Running the code](https://github.com/Nathan-Sivali-Sudikarman/Computing-Grade-distributor/wiki/Edits-to-the-code#running-the-code)
