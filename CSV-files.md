@@ -8,7 +8,7 @@ This program requires a *very specific format* for these csv files for the progr
 
 Also, ensure that the names of the student is consistent across the csv files, if not the program will have difficulties matching the data to the student.
 
-# Overview
+# Overview csv file
 
 ![image](https://user-images.githubusercontent.com/109229874/178938587-67d68701-de4f-4d14-b59d-5714318ee765.png)
 
@@ -29,8 +29,9 @@ After you have gotten the first 3 rows (headers, maxscore, at least 1 studentsco
     <tr><td>Name of Student</td><td>Paper 1 score</td><td>Paper 2 score</td><td>...</td><td>Email address of the student</td></tr>
 </table>
 
+You can also add in as many papers and grading points as you want, just add a column *to the left* of the E-mail address column.
 
-# Questions
+# Questions csv file
 
 The individual questions csv is a more detailed look into what the student has coded successfully, as decided by criteria the teacher sets.
 
