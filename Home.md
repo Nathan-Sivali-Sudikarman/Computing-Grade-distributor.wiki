@@ -13,4 +13,4 @@ Under the page where you select passwords, select "mail" and choose the device t
 
 <img width="478" alt="image" src="https://user-images.githubusercontent.com/109229874/178935510-28784bcc-e62d-47d7-b891-4236c69cb1d1.png">
 
-**write down the password that is given in the yellow box as shown. We will need that to log into your email to send the scores**
+**Write down the password that is given in the yellow box as shown. We will need that to log into your email to send the scores**
